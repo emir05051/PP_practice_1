@@ -1,0 +1,128 @@
+[
+{
+  "directory": "/workspaces/practice_1/build",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -fPIC -o CMakeFiles/dnn_objlib.dir/src/lib/activation/Sigmoid.cpp.o -c /workspaces/practice_1/src/lib/activation/Sigmoid.cpp",
+  "file": "/workspaces/practice_1/src/lib/activation/Sigmoid.cpp",
+  "output": "CMakeFiles/dnn_objlib.dir/src/lib/activation/Sigmoid.cpp.o"
+},
+{
+  "directory": "/workspaces/practice_1/build",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -fPIC -o CMakeFiles/dnn_objlib.dir/src/lib/activation/ScaledSigmoid.cpp.o -c /workspaces/practice_1/src/lib/activation/ScaledSigmoid.cpp",
+  "file": "/workspaces/practice_1/src/lib/activation/ScaledSigmoid.cpp",
+  "output": "CMakeFiles/dnn_objlib.dir/src/lib/activation/ScaledSigmoid.cpp.o"
+},
+{
+  "directory": "/workspaces/practice_1/build",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -fPIC -o CMakeFiles/dnn_objlib.dir/src/lib/activation/ReLU.cpp.o -c /workspaces/practice_1/src/lib/activation/ReLU.cpp",
+  "file": "/workspaces/practice_1/src/lib/activation/ReLU.cpp",
+  "output": "CMakeFiles/dnn_objlib.dir/src/lib/activation/ReLU.cpp.o"
+},
+{
+  "directory": "/workspaces/practice_1/build",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -fPIC -o CMakeFiles/dnn_objlib.dir/src/lib/activation/LeakyReLU.cpp.o -c /workspaces/practice_1/src/lib/activation/LeakyReLU.cpp",
+  "file": "/workspaces/practice_1/src/lib/activation/LeakyReLU.cpp",
+  "output": "CMakeFiles/dnn_objlib.dir/src/lib/activation/LeakyReLU.cpp.o"
+},
+{
+  "directory": "/workspaces/practice_1/build",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -fPIC -o CMakeFiles/dnn_objlib.dir/src/lib/loss/BinaryCrossEntropy.cpp.o -c /workspaces/practice_1/src/lib/loss/BinaryCrossEntropy.cpp",
+  "file": "/workspaces/practice_1/src/lib/loss/BinaryCrossEntropy.cpp",
+  "output": "CMakeFiles/dnn_objlib.dir/src/lib/loss/BinaryCrossEntropy.cpp.o"
+},
+{
+  "directory": "/workspaces/practice_1/build",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -fPIC -o CMakeFiles/dnn_objlib.dir/src/lib/Layer.cpp.o -c /workspaces/practice_1/src/lib/Layer.cpp",
+  "file": "/workspaces/practice_1/src/lib/Layer.cpp",
+  "output": "CMakeFiles/dnn_objlib.dir/src/lib/Layer.cpp.o"
+},
+{
+  "directory": "/workspaces/practice_1/build",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -fPIC -o CMakeFiles/dnn_objlib.dir/src/lib/Network.cpp.o -c /workspaces/practice_1/src/lib/Network.cpp",
+  "file": "/workspaces/practice_1/src/lib/Network.cpp",
+  "output": "CMakeFiles/dnn_objlib.dir/src/lib/Network.cpp.o"
+},
+{
+  "directory": "/workspaces/practice_1/build",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -fPIC -o CMakeFiles/dnn_objlib.dir/src/lib/MathUtils.cpp.o -c /workspaces/practice_1/src/lib/MathUtils.cpp",
+  "file": "/workspaces/practice_1/src/lib/MathUtils.cpp",
+  "output": "CMakeFiles/dnn_objlib.dir/src/lib/MathUtils.cpp.o"
+},
+{
+  "directory": "/workspaces/practice_1/build",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -fPIC -o CMakeFiles/dnn_objlib.dir/src/lib/IOUtils.cpp.o -c /workspaces/practice_1/src/lib/IOUtils.cpp",
+  "file": "/workspaces/practice_1/src/lib/IOUtils.cpp",
+  "output": "CMakeFiles/dnn_objlib.dir/src/lib/IOUtils.cpp.o"
+},
+{
+  "directory": "/workspaces/practice_1/build",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -o CMakeFiles/DNN_app.dir/src/app/main.cpp.o -c /workspaces/practice_1/src/app/main.cpp",
+  "file": "/workspaces/practice_1/src/app/main.cpp",
+  "output": "CMakeFiles/DNN_app.dir/src/app/main.cpp.o"
+},
+{
+  "directory": "/workspaces/practice_1/build/tests/compilation",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -fopenmp -o CMakeFiles/test_compilation_lib.dir/__/__/src/lib/activation/Sigmoid.cpp.o -c /workspaces/practice_1/src/lib/activation/Sigmoid.cpp",
+  "file": "/workspaces/practice_1/src/lib/activation/Sigmoid.cpp",
+  "output": "tests/compilation/CMakeFiles/test_compilation_lib.dir/__/__/src/lib/activation/Sigmoid.cpp.o"
+},
+{
+  "directory": "/workspaces/practice_1/build/tests/compilation",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -fopenmp -o CMakeFiles/test_compilation_lib.dir/__/__/src/lib/activation/ScaledSigmoid.cpp.o -c /workspaces/practice_1/src/lib/activation/ScaledSigmoid.cpp",
+  "file": "/workspaces/practice_1/src/lib/activation/ScaledSigmoid.cpp",
+  "output": "tests/compilation/CMakeFiles/test_compilation_lib.dir/__/__/src/lib/activation/ScaledSigmoid.cpp.o"
+},
+{
+  "directory": "/workspaces/practice_1/build/tests/compilation",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -fopenmp -o CMakeFiles/test_compilation_lib.dir/__/__/src/lib/activation/ReLU.cpp.o -c /workspaces/practice_1/src/lib/activation/ReLU.cpp",
+  "file": "/workspaces/practice_1/src/lib/activation/ReLU.cpp",
+  "output": "tests/compilation/CMakeFiles/test_compilation_lib.dir/__/__/src/lib/activation/ReLU.cpp.o"
+},
+{
+  "directory": "/workspaces/practice_1/build/tests/compilation",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -fopenmp -o CMakeFiles/test_compilation_lib.dir/__/__/src/lib/activation/LeakyReLU.cpp.o -c /workspaces/practice_1/src/lib/activation/LeakyReLU.cpp",
+  "file": "/workspaces/practice_1/src/lib/activation/LeakyReLU.cpp",
+  "output": "tests/compilation/CMakeFiles/test_compilation_lib.dir/__/__/src/lib/activation/LeakyReLU.cpp.o"
+},
+{
+  "directory": "/workspaces/practice_1/build/tests/compilation",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -fopenmp -o CMakeFiles/test_compilation_lib.dir/__/__/src/lib/loss/BinaryCrossEntropy.cpp.o -c /workspaces/practice_1/src/lib/loss/BinaryCrossEntropy.cpp",
+  "file": "/workspaces/practice_1/src/lib/loss/BinaryCrossEntropy.cpp",
+  "output": "tests/compilation/CMakeFiles/test_compilation_lib.dir/__/__/src/lib/loss/BinaryCrossEntropy.cpp.o"
+},
+{
+  "directory": "/workspaces/practice_1/build/tests/compilation",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -fopenmp -o CMakeFiles/test_compilation_lib.dir/__/__/src/lib/Layer.cpp.o -c /workspaces/practice_1/src/lib/Layer.cpp",
+  "file": "/workspaces/practice_1/src/lib/Layer.cpp",
+  "output": "tests/compilation/CMakeFiles/test_compilation_lib.dir/__/__/src/lib/Layer.cpp.o"
+},
+{
+  "directory": "/workspaces/practice_1/build/tests/compilation",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -fopenmp -o CMakeFiles/test_compilation_lib.dir/__/__/src/lib/Network.cpp.o -c /workspaces/practice_1/src/lib/Network.cpp",
+  "file": "/workspaces/practice_1/src/lib/Network.cpp",
+  "output": "tests/compilation/CMakeFiles/test_compilation_lib.dir/__/__/src/lib/Network.cpp.o"
+},
+{
+  "directory": "/workspaces/practice_1/build/tests/compilation",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -fopenmp -o CMakeFiles/test_compilation_lib.dir/__/__/src/lib/MathUtils.cpp.o -c /workspaces/practice_1/src/lib/MathUtils.cpp",
+  "file": "/workspaces/practice_1/src/lib/MathUtils.cpp",
+  "output": "tests/compilation/CMakeFiles/test_compilation_lib.dir/__/__/src/lib/MathUtils.cpp.o"
+},
+{
+  "directory": "/workspaces/practice_1/build/tests/compilation",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -fopenmp -o CMakeFiles/test_compilation_lib.dir/__/__/src/lib/IOUtils.cpp.o -c /workspaces/practice_1/src/lib/IOUtils.cpp",
+  "file": "/workspaces/practice_1/src/lib/IOUtils.cpp",
+  "output": "tests/compilation/CMakeFiles/test_compilation_lib.dir/__/__/src/lib/IOUtils.cpp.o"
+},
+{
+  "directory": "/workspaces/practice_1/build/tests/compilation",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -o CMakeFiles/test_compilation_interface.dir/InterfaceCheck.cpp.o -c /workspaces/practice_1/tests/compilation/InterfaceCheck.cpp",
+  "file": "/workspaces/practice_1/tests/compilation/InterfaceCheck.cpp",
+  "output": "tests/compilation/CMakeFiles/test_compilation_interface.dir/InterfaceCheck.cpp.o"
+},
+{
+  "directory": "/workspaces/practice_1/build/tests/compilation",
+  "command": "/usr/bin/g++  -I/workspaces/practice_1/include/lib -g -std=gnu++17 -fopenmp -o CMakeFiles/test_compilation_app.dir/__/__/src/app/main.cpp.o -c /workspaces/practice_1/src/app/main.cpp",
+  "file": "/workspaces/practice_1/src/app/main.cpp",
+  "output": "tests/compilation/CMakeFiles/test_compilation_app.dir/__/__/src/app/main.cpp.o"
+}
+]

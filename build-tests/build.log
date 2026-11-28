@@ -1,0 +1,61 @@
+[ 33%] Built target gtest
+[ 66%] Built target gtest_main
+[100%] Built target t01_activation_headers
+[ 20%] Built target gtest
+[ 40%] Built target gtest_main
+[100%] Built target t02_activation_functions
+[ 16%] Built target gtest
+[ 33%] Built target gtest_main
+[ 75%] Built target dnn_test_fallbacks
+[100%] Built target t03_dot_product_sum
+[ 33%] Built target gtest
+[ 66%] Built target gtest_main
+[100%] Built target t04_normalize
+[ 38%] Built target dnn_test_fallbacks
+[ 53%] Built target gtest
+[ 69%] Built target gtest_main
+[100%] Built target t05_layer_forward
+[ 38%] Built target dnn_test_fallbacks
+[ 53%] Built target gtest
+[ 69%] Built target gtest_main
+[100%] Built target t06_layer_backward
+[ 38%] Built target dnn_test_fallbacks
+[ 53%] Built target gtest
+[ 69%] Built target gtest_main
+[100%] Built target t07_layer_update_parameters
+[ 38%] Built target dnn_test_fallbacks
+[ 53%] Built target gtest
+[ 69%] Built target gtest_main
+[100%] Built target t08_layer_commit
+[ 35%] Built target dnn_test_fallbacks
+[ 50%] Built target gtest
+[ 64%] Built target gtest_main
+[ 71%] Building CXX object tests/CMakeFiles/t09_network_construction.dir/__/src/lib/Network.cpp.o
+[ 78%] Linking CXX executable t09_network_construction
+[100%] Built target t09_network_construction
+[ 35%] Built target dnn_test_fallbacks
+[ 50%] Built target gtest
+[ 64%] Built target gtest_main
+[ 71%] Building CXX object tests/CMakeFiles/t10_network_add_layer.dir/__/src/lib/Network.cpp.o
+[ 78%] Linking CXX executable t10_network_add_layer
+[100%] Built target t10_network_add_layer
+[ 35%] Built target dnn_test_fallbacks
+[ 50%] Built target gtest
+[ 64%] Built target gtest_main
+[ 71%] Building CXX object tests/CMakeFiles/t11_network_propagation.dir/__/src/lib/Network.cpp.o
+[ 78%] Linking CXX executable t11_network_propagation
+[100%] Built target t11_network_propagation
+[ 35%] Built target dnn_test_fallbacks
+[ 50%] Built target gtest
+[ 64%] Built target gtest_main
+[ 71%] Building CXX object tests/CMakeFiles/t12_network_training.dir/__/src/lib/Network.cpp.o
+[ 78%] Linking CXX executable t12_network_training
+[100%] Built target t12_network_training
+[ 38%] Built target dnn_test_fallbacks
+[ 53%] Built target gtest
+[ 69%] Built target gtest_main
+[100%] Built target t13_bce_cost
+[ 38%] Built target dnn_test_fallbacks
+[ 53%] Built target gtest
+[ 69%] Built target gtest_main
+[100%] Built target t14_bce_accuracy_gradient

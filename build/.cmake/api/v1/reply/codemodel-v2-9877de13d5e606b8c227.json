@@ -1,0 +1,169 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "OpenMP::OpenMP_CXX::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-OpenMP__OpenMP_CXX-Debug-401511dd513f9182970d.json",
+					"name" : "OpenMP::OpenMP_CXX",
+					"projectIndex" : 0
+				}
+			],
+			"directories" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						0
+					],
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"jsonFile" : "directory-.-Debug-9ad1a58d4644cf6543fa.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				},
+				{
+					"build" : "tests/compilation",
+					"jsonFile" : "directory-tests.compilation-Debug-af08ca7fbd1f8fb6ce49.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tests/compilation",
+					"targetIndexes" : 
+					[
+						4,
+						5,
+						6,
+						7,
+						8
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						0
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "DNN",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "DNN_a::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DNN_a-Debug-caf3e4ec580f12236c15.json",
+					"name" : "DNN_a",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "DNN_app::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DNN_app-Debug-4b0e0e40be0698c85318.json",
+					"name" : "DNN_app",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "DNN_so::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DNN_so-Debug-a21472ab2e7e1398e6ba.json",
+					"name" : "DNN_so",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dnn_objlib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dnn_objlib-Debug-1169e73e060cba5d5e16.json",
+					"name" : "dnn_objlib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_compilation::@112a088c4367eeea4e19",
+					"jsonFile" : "target-test_compilation-Debug-244aa88d4755a004e2c5.json",
+					"name" : "test_compilation",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_compilation_app::@112a088c4367eeea4e19",
+					"jsonFile" : "target-test_compilation_app-Debug-621de113ff66c6c0fe69.json",
+					"name" : "test_compilation_app",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_compilation_check::@112a088c4367eeea4e19",
+					"jsonFile" : "target-test_compilation_check-Debug-88855c4e05ea909602bc.json",
+					"name" : "test_compilation_check",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_compilation_interface::@112a088c4367eeea4e19",
+					"jsonFile" : "target-test_compilation_interface-Debug-32bc7958a184d258d8a3.json",
+					"name" : "test_compilation_interface",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_compilation_lib::@112a088c4367eeea4e19",
+					"jsonFile" : "target-test_compilation_lib-Debug-e3356d50c0ee2534d2c1.json",
+					"name" : "test_compilation_lib",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/workspaces/practice_1/build",
+		"source" : "/workspaces/practice_1"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	}
+}

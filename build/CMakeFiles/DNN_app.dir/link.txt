@@ -1,0 +1,1 @@
+/usr/bin/g++ -g -Wl,--dependency-file=CMakeFiles/DNN_app.dir/link.d CMakeFiles/DNN_app.dir/src/app/main.cpp.o -o DNN_app  -Wl,-rpath,/workspaces/practice_1/build libDNN.so

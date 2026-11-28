@@ -1,0 +1,12 @@
+{
+	"InstallScripts" : 
+	[
+		"/workspaces/practice_1/build-tests/cmake_install.cmake",
+		"/workspaces/practice_1/build-tests/tests/compilation/cmake_install.cmake",
+		"/workspaces/practice_1/build-tests/tests/cmake_install.cmake",
+		"/workspaces/practice_1/build-tests/_deps/googletest-build/cmake_install.cmake",
+		"/workspaces/practice_1/build-tests/_deps/googletest-build/googletest/cmake_install.cmake",
+		"/workspaces/practice_1/build-tests/tests/reference/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

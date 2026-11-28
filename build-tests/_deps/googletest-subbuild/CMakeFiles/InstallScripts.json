@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/workspaces/practice_1/build-tests/_deps/googletest-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

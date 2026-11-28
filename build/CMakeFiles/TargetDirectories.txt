@@ -1,0 +1,15 @@
+/workspaces/practice_1/build/CMakeFiles/dnn_objlib.dir
+/workspaces/practice_1/build/CMakeFiles/DNN_so.dir
+/workspaces/practice_1/build/CMakeFiles/DNN_a.dir
+/workspaces/practice_1/build/CMakeFiles/DNN_app.dir
+/workspaces/practice_1/build/CMakeFiles/test.dir
+/workspaces/practice_1/build/CMakeFiles/edit_cache.dir
+/workspaces/practice_1/build/CMakeFiles/rebuild_cache.dir
+/workspaces/practice_1/build/tests/compilation/CMakeFiles/test_compilation_lib.dir
+/workspaces/practice_1/build/tests/compilation/CMakeFiles/test_compilation_interface.dir
+/workspaces/practice_1/build/tests/compilation/CMakeFiles/test_compilation_check.dir
+/workspaces/practice_1/build/tests/compilation/CMakeFiles/test_compilation_app.dir
+/workspaces/practice_1/build/tests/compilation/CMakeFiles/test_compilation.dir
+/workspaces/practice_1/build/tests/compilation/CMakeFiles/test.dir
+/workspaces/practice_1/build/tests/compilation/CMakeFiles/edit_cache.dir
+/workspaces/practice_1/build/tests/compilation/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,443 @@
+Start testing: Nov 28 13:42 UTC
+----------------------------------------------------------
+2/15 Testing: t01_activation_headers
+2/15 Test: t01_activation_headers
+Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t01_activation_headers" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t01_activation_headers" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
+Directory: /workspaces/practice_1/build-tests/tests
+"t01_activation_headers" start time: Nov 28 13:42 UTC
+Output:
+----------------------------------------------------------
+[ 33%] Built target gtest
+[ 66%] Built target gtest_main
+[100%] Built target t01_activation_headers
+Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from ActivationHeaders
+[ RUN      ] ActivationHeaders.Sigmoid
+[       OK ] ActivationHeaders.Sigmoid (0 ms)
+[ RUN      ] ActivationHeaders.ScaledSigmoid
+[       OK ] ActivationHeaders.ScaledSigmoid (0 ms)
+[ RUN      ] ActivationHeaders.ReLU
+[       OK ] ActivationHeaders.ReLU (0 ms)
+[ RUN      ] ActivationHeaders.LeakyReLU
+[       OK ] ActivationHeaders.LeakyReLU (0 ms)
+[----------] 4 tests from ActivationHeaders (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 4 tests.
+<end of output>
+Test time =   0.59 sec
+----------------------------------------------------------
+Test Passed.
+"t01_activation_headers" end time: Nov 28 13:42 UTC
+"t01_activation_headers" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/15 Testing: t02_activation_functions
+3/15 Test: t02_activation_functions
+Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t02_activation_functions" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t02_activation_functions" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
+Directory: /workspaces/practice_1/build-tests/tests
+"t02_activation_functions" start time: Nov 28 13:42 UTC
+Output:
+----------------------------------------------------------
+[ 20%] Built target gtest
+[ 40%] Built target gtest_main
+[100%] Built target t02_activation_functions
+Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from ActivationFunctions
+[ RUN      ] ActivationFunctions.Sigmoid
+[       OK ] ActivationFunctions.Sigmoid (0 ms)
+[ RUN      ] ActivationFunctions.ScaledSigmoid
+[       OK ] ActivationFunctions.ScaledSigmoid (0 ms)
+[ RUN      ] ActivationFunctions.ReLU
+[       OK ] ActivationFunctions.ReLU (0 ms)
+[ RUN      ] ActivationFunctions.LeakyReLU
+[       OK ] ActivationFunctions.LeakyReLU (0 ms)
+[----------] 4 tests from ActivationFunctions (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (1 ms total)
+[  PASSED  ] 4 tests.
+<end of output>
+Test time =   0.65 sec
+----------------------------------------------------------
+Test Passed.
+"t02_activation_functions" end time: Nov 28 13:42 UTC
+"t02_activation_functions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/15 Testing: t03_dot_product_sum
+4/15 Test: t03_dot_product_sum
+Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t03_dot_product_sum" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t03_dot_product_sum" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
+Directory: /workspaces/practice_1/build-tests/tests
+"t03_dot_product_sum" start time: Nov 28 13:42 UTC
+Output:
+----------------------------------------------------------
+[ 16%] Built target gtest
+[ 33%] Built target gtest_main
+[ 75%] Built target dnn_test_fallbacks
+[100%] Built target t03_dot_product_sum
+Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from MathUtils
+[ RUN      ] MathUtils.DotProduct
+[       OK ] MathUtils.DotProduct (0 ms)
+[ RUN      ] MathUtils.Sum
+[       OK ] MathUtils.Sum (0 ms)
+[----------] 2 tests from MathUtils (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 2 tests.
+<end of output>
+Test time =   0.73 sec
+----------------------------------------------------------
+Test Passed.
+"t03_dot_product_sum" end time: Nov 28 13:42 UTC
+"t03_dot_product_sum" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/15 Testing: t04_normalize
+5/15 Test: t04_normalize
+Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t04_normalize" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t04_normalize" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
+Directory: /workspaces/practice_1/build-tests/tests
+"t04_normalize" start time: Nov 28 13:42 UTC
+Output:
+----------------------------------------------------------
+[ 33%] Built target gtest
+[ 66%] Built target gtest_main
+[100%] Built target t04_normalize
+Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Normalize
+[ RUN      ] Normalize.MatchesReference
+[       OK ] Normalize.MatchesReference (0 ms)
+[----------] 1 test from Normalize (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.59 sec
+----------------------------------------------------------
+Test Passed.
+"t04_normalize" end time: Nov 28 13:42 UTC
+"t04_normalize" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/15 Testing: t05_layer_forward
+6/15 Test: t05_layer_forward
+Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t05_layer_forward" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t05_layer_forward" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
+Directory: /workspaces/practice_1/build-tests/tests
+"t05_layer_forward" start time: Nov 28 13:42 UTC
+Output:
+----------------------------------------------------------
+[ 15%] Built target gtest
+[ 30%] Built target gtest_main
+[ 69%] Built target dnn_test_fallbacks
+[100%] Built target t05_layer_forward
+Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LayerForward
+[ RUN      ] LayerForward.MatchesReference
+[       OK ] LayerForward.MatchesReference (6 ms)
+[----------] 1 test from LayerForward (6 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (6 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.72 sec
+----------------------------------------------------------
+Test Passed.
+"t05_layer_forward" end time: Nov 28 13:42 UTC
+"t05_layer_forward" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/15 Testing: t06_layer_backward
+7/15 Test: t06_layer_backward
+Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t06_layer_backward" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t06_layer_backward" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
+Directory: /workspaces/practice_1/build-tests/tests
+"t06_layer_backward" start time: Nov 28 13:42 UTC
+Output:
+----------------------------------------------------------
+[ 15%] Built target gtest
+[ 30%] Built target gtest_main
+[ 69%] Built target dnn_test_fallbacks
+[100%] Built target t06_layer_backward
+Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LayerBackward
+[ RUN      ] LayerBackward.MatchesReference
+[       OK ] LayerBackward.MatchesReference (2 ms)
+[----------] 1 test from LayerBackward (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.75 sec
+----------------------------------------------------------
+Test Passed.
+"t06_layer_backward" end time: Nov 28 13:42 UTC
+"t06_layer_backward" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/15 Testing: t07_layer_update_parameters
+8/15 Test: t07_layer_update_parameters
+Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t07_layer_update_parameters" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t07_layer_update_parameters" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
+Directory: /workspaces/practice_1/build-tests/tests
+"t07_layer_update_parameters" start time: Nov 28 13:42 UTC
+Output:
+----------------------------------------------------------
+[ 15%] Built target gtest
+[ 30%] Built target gtest_main
+[ 69%] Built target dnn_test_fallbacks
+[100%] Built target t07_layer_update_parameters
+Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LayerUpdateParameters
+[ RUN      ] LayerUpdateParameters.MatchesReference
+[       OK ] LayerUpdateParameters.MatchesReference (5 ms)
+[----------] 1 test from LayerUpdateParameters (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (5 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.76 sec
+----------------------------------------------------------
+Test Passed.
+"t07_layer_update_parameters" end time: Nov 28 13:42 UTC
+"t07_layer_update_parameters" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/15 Testing: t08_layer_commit
+9/15 Test: t08_layer_commit
+Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t08_layer_commit" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t08_layer_commit" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
+Directory: /workspaces/practice_1/build-tests/tests
+"t08_layer_commit" start time: Nov 28 13:42 UTC
+Output:
+----------------------------------------------------------
+[ 15%] Built target gtest
+[ 30%] Built target gtest_main
+[ 69%] Built target dnn_test_fallbacks
+[100%] Built target t08_layer_commit
+Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LayerCommit
+[ RUN      ] LayerCommit.MatchesReference
+[       OK ] LayerCommit.MatchesReference (5 ms)
+[----------] 1 test from LayerCommit (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (5 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.75 sec
+----------------------------------------------------------
+Test Passed.
+"t08_layer_commit" end time: Nov 28 13:42 UTC
+"t08_layer_commit" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/15 Testing: t09_network_construction
+10/15 Test: t09_network_construction
+Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t09_network_construction" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t09_network_construction" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
+Directory: /workspaces/practice_1/build-tests/tests
+"t09_network_construction" start time: Nov 28 13:42 UTC
+Output:
+----------------------------------------------------------
+[ 14%] Built target gtest
+[ 28%] Built target gtest_main
+[ 64%] Built target dnn_test_fallbacks
+[100%] Built target t09_network_construction
+Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from NetworkConstruction
+[ RUN      ] NetworkConstruction.Constructor
+[       OK ] NetworkConstruction.Constructor (2 ms)
+[ RUN      ] NetworkConstruction.Destructor
+[       OK ] NetworkConstruction.Destructor (0 ms)
+[----------] 2 tests from NetworkConstruction (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (2 ms total)
+[  PASSED  ] 2 tests.
+<end of output>
+Test time =   1.48 sec
+----------------------------------------------------------
+Test Passed.
+"t09_network_construction" end time: Nov 28 13:42 UTC
+"t09_network_construction" time elapsed: 00:00:01
+----------------------------------------------------------
+
+11/15 Testing: t10_network_add_layer
+11/15 Test: t10_network_add_layer
+Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t10_network_add_layer" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t10_network_add_layer" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
+Directory: /workspaces/practice_1/build-tests/tests
+"t10_network_add_layer" start time: Nov 28 13:42 UTC
+Output:
+----------------------------------------------------------
+[ 14%] Built target gtest
+[ 28%] Built target gtest_main
+[ 64%] Built target dnn_test_fallbacks
+[100%] Built target t10_network_add_layer
+Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from NetworkAddLayer
+[ RUN      ] NetworkAddLayer.AddLayer
+[       OK ] NetworkAddLayer.AddLayer (2 ms)
+[ RUN      ] NetworkAddLayer.GetLayerInput
+[       OK ] NetworkAddLayer.GetLayerInput (0 ms)
+[----------] 2 tests from NetworkAddLayer (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (2 ms total)
+[  PASSED  ] 2 tests.
+<end of output>
+Test time =   1.47 sec
+----------------------------------------------------------
+Test Passed.
+"t10_network_add_layer" end time: Nov 28 13:42 UTC
+"t10_network_add_layer" time elapsed: 00:00:01
+----------------------------------------------------------
+
+12/15 Testing: t11_network_propagation
+12/15 Test: t11_network_propagation
+Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t11_network_propagation" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t11_network_propagation" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
+Directory: /workspaces/practice_1/build-tests/tests
+"t11_network_propagation" start time: Nov 28 13:42 UTC
+Output:
+----------------------------------------------------------
+[ 14%] Built target gtest
+[ 28%] Built target gtest_main
+[ 64%] Built target dnn_test_fallbacks
+[100%] Built target t11_network_propagation
+Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NetworkPropagation
+[ RUN      ] NetworkPropagation.MatchesReference
+[       OK ] NetworkPropagation.MatchesReference (4 ms)
+[----------] 1 test from NetworkPropagation (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   1.47 sec
+----------------------------------------------------------
+Test Passed.
+"t11_network_propagation" end time: Nov 28 13:42 UTC
+"t11_network_propagation" time elapsed: 00:00:01
+----------------------------------------------------------
+
+13/15 Testing: t12_network_training
+13/15 Test: t12_network_training
+Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t12_network_training" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t12_network_training" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
+Directory: /workspaces/practice_1/build-tests/tests
+"t12_network_training" start time: Nov 28 13:42 UTC
+Output:
+----------------------------------------------------------
+[ 14%] Built target gtest
+[ 28%] Built target gtest_main
+[ 64%] Built target dnn_test_fallbacks
+[100%] Built target t12_network_training
+Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NetworkTraining
+[ RUN      ] NetworkTraining.MatchesReference
+[       OK ] NetworkTraining.MatchesReference (2157 ms)
+[----------] 1 test from NetworkTraining (2157 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2157 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   3.61 sec
+----------------------------------------------------------
+Test Passed.
+"t12_network_training" end time: Nov 28 13:42 UTC
+"t12_network_training" time elapsed: 00:00:03
+----------------------------------------------------------
+
+14/15 Testing: t13_bce_cost
+14/15 Test: t13_bce_cost
+Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t13_bce_cost" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t13_bce_cost" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
+Directory: /workspaces/practice_1/build-tests/tests
+"t13_bce_cost" start time: Nov 28 13:42 UTC
+Output:
+----------------------------------------------------------
+[ 15%] Built target gtest
+[ 30%] Built target gtest_main
+[ 69%] Built target dnn_test_fallbacks
+[100%] Built target t13_bce_cost
+Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BinaryCrossEntropy
+[ RUN      ] BinaryCrossEntropy.GetCostValue
+[       OK ] BinaryCrossEntropy.GetCostValue (0 ms)
+[----------] 1 test from BinaryCrossEntropy (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.71 sec
+----------------------------------------------------------
+Test Passed.
+"t13_bce_cost" end time: Nov 28 13:42 UTC
+"t13_bce_cost" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/15 Testing: t14_bce_accuracy_gradient
+15/15 Test: t14_bce_accuracy_gradient
+Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t14_bce_accuracy_gradient" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t14_bce_accuracy_gradient" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
+Directory: /workspaces/practice_1/build-tests/tests
+"t14_bce_accuracy_gradient" start time: Nov 28 13:42 UTC
+Output:
+----------------------------------------------------------
+[ 15%] Built target gtest
+[ 30%] Built target gtest_main
+[ 69%] Built target dnn_test_fallbacks
+[100%] Built target t14_bce_accuracy_gradient
+Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from BinaryCrossEntropy
+[ RUN      ] BinaryCrossEntropy.GetAccuracyValue
+[       OK ] BinaryCrossEntropy.GetAccuracyValue (0 ms)
+[ RUN      ] BinaryCrossEntropy.GetGradient
+[       OK ] BinaryCrossEntropy.GetGradient (0 ms)
+[----------] 2 tests from BinaryCrossEntropy (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 2 tests.
+<end of output>
+Test time =   0.72 sec
+----------------------------------------------------------
+Test Passed.
+"t14_bce_accuracy_gradient" end time: Nov 28 13:42 UTC
+"t14_bce_accuracy_gradient" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 28 13:42 UTC
+
+unit =  15.00 sec*proc
+

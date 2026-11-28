@@ -1,0 +1,15 @@
+t01_activation_headers 6 0.0985239
+t02_activation_functions 6 0.109136
+t03_dot_product_sum 6 0.121404
+t04_normalize 6 0.0982377
+t05_layer_forward 6 0.120293
+t06_layer_backward 5 0.149855
+t07_layer_update_parameters 6 0.126166
+t08_layer_commit 5 0.150532
+t09_network_construction 5 0.29623
+t10_network_add_layer 5 0.29413
+t11_network_propagation 4 0.36743
+t12_network_training 4 0.901935
+t13_bce_cost 6 0.117739
+t14_bce_accuracy_gradient 5 0.144563
+---

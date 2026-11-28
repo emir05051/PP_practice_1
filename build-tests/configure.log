@@ -1,0 +1,4 @@
+-- Unit tests: using prebuilt reference /workspaces/practice_1/tests/reference/prebuilt/libdnn_ref.a
+-- Configuring done (0.7s)
+-- Generating done (3.3s)
+-- Build files have been written to: /workspaces/practice_1/build-tests
