@@ -30,26 +30,18 @@
 [ 35%] Built target dnn_test_fallbacks
 [ 50%] Built target gtest
 [ 64%] Built target gtest_main
-[ 71%] Building CXX object tests/CMakeFiles/t09_network_construction.dir/__/src/lib/Network.cpp.o
-[ 78%] Linking CXX executable t09_network_construction
 [100%] Built target t09_network_construction
 [ 35%] Built target dnn_test_fallbacks
 [ 50%] Built target gtest
 [ 64%] Built target gtest_main
-[ 71%] Building CXX object tests/CMakeFiles/t10_network_add_layer.dir/__/src/lib/Network.cpp.o
-[ 78%] Linking CXX executable t10_network_add_layer
 [100%] Built target t10_network_add_layer
 [ 35%] Built target dnn_test_fallbacks
 [ 50%] Built target gtest
 [ 64%] Built target gtest_main
-[ 71%] Building CXX object tests/CMakeFiles/t11_network_propagation.dir/__/src/lib/Network.cpp.o
-[ 78%] Linking CXX executable t11_network_propagation
 [100%] Built target t11_network_propagation
 [ 35%] Built target dnn_test_fallbacks
 [ 50%] Built target gtest
 [ 64%] Built target gtest_main
-[ 71%] Building CXX object tests/CMakeFiles/t12_network_training.dir/__/src/lib/Network.cpp.o
-[ 78%] Linking CXX executable t12_network_training
 [100%] Built target t12_network_training
 [ 38%] Built target dnn_test_fallbacks
 [ 53%] Built target gtest

@@ -1,10 +1,10 @@
-Start testing: Nov 28 13:42 UTC
+Start testing: Nov 28 14:40 UTC
 ----------------------------------------------------------
 2/15 Testing: t01_activation_headers
 2/15 Test: t01_activation_headers
 Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t01_activation_headers" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t01_activation_headers" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
 Directory: /workspaces/practice_1/build-tests/tests
-"t01_activation_headers" start time: Nov 28 13:42 UTC
+"t01_activation_headers" start time: Nov 28 14:40 UTC
 Output:
 ----------------------------------------------------------
 [ 33%] Built target gtest
@@ -28,10 +28,10 @@ Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/goog
 [==========] 4 tests from 1 test suite ran. (0 ms total)
 [  PASSED  ] 4 tests.
 <end of output>
-Test time =   0.59 sec
+Test time =   0.58 sec
 ----------------------------------------------------------
 Test Passed.
-"t01_activation_headers" end time: Nov 28 13:42 UTC
+"t01_activation_headers" end time: Nov 28 14:40 UTC
 "t01_activation_headers" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -39,7 +39,7 @@ Test Passed.
 3/15 Test: t02_activation_functions
 Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t02_activation_functions" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t02_activation_functions" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
 Directory: /workspaces/practice_1/build-tests/tests
-"t02_activation_functions" start time: Nov 28 13:42 UTC
+"t02_activation_functions" start time: Nov 28 14:40 UTC
 Output:
 ----------------------------------------------------------
 [ 20%] Built target gtest
@@ -63,10 +63,10 @@ Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/goog
 [==========] 4 tests from 1 test suite ran. (1 ms total)
 [  PASSED  ] 4 tests.
 <end of output>
-Test time =   0.65 sec
+Test time =   0.71 sec
 ----------------------------------------------------------
 Test Passed.
-"t02_activation_functions" end time: Nov 28 13:42 UTC
+"t02_activation_functions" end time: Nov 28 14:40 UTC
 "t02_activation_functions" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -74,7 +74,7 @@ Test Passed.
 4/15 Test: t03_dot_product_sum
 Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t03_dot_product_sum" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t03_dot_product_sum" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
 Directory: /workspaces/practice_1/build-tests/tests
-"t03_dot_product_sum" start time: Nov 28 13:42 UTC
+"t03_dot_product_sum" start time: Nov 28 14:40 UTC
 Output:
 ----------------------------------------------------------
 [ 16%] Built target gtest
@@ -95,10 +95,10 @@ Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/goog
 [==========] 2 tests from 1 test suite ran. (0 ms total)
 [  PASSED  ] 2 tests.
 <end of output>
-Test time =   0.73 sec
+Test time =   0.74 sec
 ----------------------------------------------------------
 Test Passed.
-"t03_dot_product_sum" end time: Nov 28 13:42 UTC
+"t03_dot_product_sum" end time: Nov 28 14:40 UTC
 "t03_dot_product_sum" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -106,7 +106,7 @@ Test Passed.
 5/15 Test: t04_normalize
 Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t04_normalize" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t04_normalize" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
 Directory: /workspaces/practice_1/build-tests/tests
-"t04_normalize" start time: Nov 28 13:42 UTC
+"t04_normalize" start time: Nov 28 14:40 UTC
 Output:
 ----------------------------------------------------------
 [ 33%] Built target gtest
@@ -124,10 +124,10 @@ Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/goog
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.59 sec
+Test time =   0.58 sec
 ----------------------------------------------------------
 Test Passed.
-"t04_normalize" end time: Nov 28 13:42 UTC
+"t04_normalize" end time: Nov 28 14:40 UTC
 "t04_normalize" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -135,7 +135,7 @@ Test Passed.
 6/15 Test: t05_layer_forward
 Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t05_layer_forward" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t05_layer_forward" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
 Directory: /workspaces/practice_1/build-tests/tests
-"t05_layer_forward" start time: Nov 28 13:42 UTC
+"t05_layer_forward" start time: Nov 28 14:40 UTC
 Output:
 ----------------------------------------------------------
 [ 15%] Built target gtest
@@ -154,10 +154,10 @@ Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/goog
 [==========] 1 test from 1 test suite ran. (6 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.72 sec
+Test time =   0.77 sec
 ----------------------------------------------------------
 Test Passed.
-"t05_layer_forward" end time: Nov 28 13:42 UTC
+"t05_layer_forward" end time: Nov 28 14:40 UTC
 "t05_layer_forward" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -165,7 +165,7 @@ Test Passed.
 7/15 Test: t06_layer_backward
 Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t06_layer_backward" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t06_layer_backward" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
 Directory: /workspaces/practice_1/build-tests/tests
-"t06_layer_backward" start time: Nov 28 13:42 UTC
+"t06_layer_backward" start time: Nov 28 14:40 UTC
 Output:
 ----------------------------------------------------------
 [ 15%] Built target gtest
@@ -177,17 +177,17 @@ Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/goog
 [----------] Global test environment set-up.
 [----------] 1 test from LayerBackward
 [ RUN      ] LayerBackward.MatchesReference
-[       OK ] LayerBackward.MatchesReference (2 ms)
-[----------] 1 test from LayerBackward (2 ms total)
+[       OK ] LayerBackward.MatchesReference (3 ms)
+[----------] 1 test from LayerBackward (3 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (2 ms total)
+[==========] 1 test from 1 test suite ran. (3 ms total)
 [  PASSED  ] 1 test.
 <end of output>
 Test time =   0.75 sec
 ----------------------------------------------------------
 Test Passed.
-"t06_layer_backward" end time: Nov 28 13:42 UTC
+"t06_layer_backward" end time: Nov 28 14:41 UTC
 "t06_layer_backward" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -195,7 +195,7 @@ Test Passed.
 8/15 Test: t07_layer_update_parameters
 Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t07_layer_update_parameters" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t07_layer_update_parameters" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
 Directory: /workspaces/practice_1/build-tests/tests
-"t07_layer_update_parameters" start time: Nov 28 13:42 UTC
+"t07_layer_update_parameters" start time: Nov 28 14:41 UTC
 Output:
 ----------------------------------------------------------
 [ 15%] Built target gtest
@@ -214,10 +214,10 @@ Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/goog
 [==========] 1 test from 1 test suite ran. (5 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.76 sec
+Test time =   0.74 sec
 ----------------------------------------------------------
 Test Passed.
-"t07_layer_update_parameters" end time: Nov 28 13:42 UTC
+"t07_layer_update_parameters" end time: Nov 28 14:41 UTC
 "t07_layer_update_parameters" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -225,7 +225,7 @@ Test Passed.
 9/15 Test: t08_layer_commit
 Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t08_layer_commit" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t08_layer_commit" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
 Directory: /workspaces/practice_1/build-tests/tests
-"t08_layer_commit" start time: Nov 28 13:42 UTC
+"t08_layer_commit" start time: Nov 28 14:41 UTC
 Output:
 ----------------------------------------------------------
 [ 15%] Built target gtest
@@ -244,10 +244,10 @@ Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/goog
 [==========] 1 test from 1 test suite ran. (5 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.75 sec
+Test time =   0.76 sec
 ----------------------------------------------------------
 Test Passed.
-"t08_layer_commit" end time: Nov 28 13:42 UTC
+"t08_layer_commit" end time: Nov 28 14:41 UTC
 "t08_layer_commit" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -255,7 +255,7 @@ Test Passed.
 10/15 Test: t09_network_construction
 Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t09_network_construction" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t09_network_construction" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
 Directory: /workspaces/practice_1/build-tests/tests
-"t09_network_construction" start time: Nov 28 13:42 UTC
+"t09_network_construction" start time: Nov 28 14:41 UTC
 Output:
 ----------------------------------------------------------
 [ 14%] Built target gtest
@@ -276,18 +276,18 @@ Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/goog
 [==========] 2 tests from 1 test suite ran. (2 ms total)
 [  PASSED  ] 2 tests.
 <end of output>
-Test time =   1.48 sec
+Test time =   0.73 sec
 ----------------------------------------------------------
 Test Passed.
-"t09_network_construction" end time: Nov 28 13:42 UTC
-"t09_network_construction" time elapsed: 00:00:01
+"t09_network_construction" end time: Nov 28 14:41 UTC
+"t09_network_construction" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 11/15 Testing: t10_network_add_layer
 11/15 Test: t10_network_add_layer
 Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t10_network_add_layer" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t10_network_add_layer" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
 Directory: /workspaces/practice_1/build-tests/tests
-"t10_network_add_layer" start time: Nov 28 13:42 UTC
+"t10_network_add_layer" start time: Nov 28 14:41 UTC
 Output:
 ----------------------------------------------------------
 [ 14%] Built target gtest
@@ -308,18 +308,18 @@ Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/goog
 [==========] 2 tests from 1 test suite ran. (2 ms total)
 [  PASSED  ] 2 tests.
 <end of output>
-Test time =   1.47 sec
+Test time =   0.78 sec
 ----------------------------------------------------------
 Test Passed.
-"t10_network_add_layer" end time: Nov 28 13:42 UTC
-"t10_network_add_layer" time elapsed: 00:00:01
+"t10_network_add_layer" end time: Nov 28 14:41 UTC
+"t10_network_add_layer" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 12/15 Testing: t11_network_propagation
 12/15 Test: t11_network_propagation
 Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t11_network_propagation" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t11_network_propagation" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
 Directory: /workspaces/practice_1/build-tests/tests
-"t11_network_propagation" start time: Nov 28 13:42 UTC
+"t11_network_propagation" start time: Nov 28 14:41 UTC
 Output:
 ----------------------------------------------------------
 [ 14%] Built target gtest
@@ -338,18 +338,18 @@ Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/goog
 [==========] 1 test from 1 test suite ran. (4 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   1.47 sec
+Test time =   0.78 sec
 ----------------------------------------------------------
 Test Passed.
-"t11_network_propagation" end time: Nov 28 13:42 UTC
-"t11_network_propagation" time elapsed: 00:00:01
+"t11_network_propagation" end time: Nov 28 14:41 UTC
+"t11_network_propagation" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 13/15 Testing: t12_network_training
 13/15 Test: t12_network_training
 Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t12_network_training" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t12_network_training" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
 Directory: /workspaces/practice_1/build-tests/tests
-"t12_network_training" start time: Nov 28 13:42 UTC
+"t12_network_training" start time: Nov 28 14:41 UTC
 Output:
 ----------------------------------------------------------
 [ 14%] Built target gtest
@@ -361,25 +361,25 @@ Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/goog
 [----------] Global test environment set-up.
 [----------] 1 test from NetworkTraining
 [ RUN      ] NetworkTraining.MatchesReference
-[       OK ] NetworkTraining.MatchesReference (2157 ms)
-[----------] 1 test from NetworkTraining (2157 ms total)
+[       OK ] NetworkTraining.MatchesReference (2191 ms)
+[----------] 1 test from NetworkTraining (2191 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (2157 ms total)
+[==========] 1 test from 1 test suite ran. (2191 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   3.61 sec
+Test time =   2.96 sec
 ----------------------------------------------------------
 Test Passed.
-"t12_network_training" end time: Nov 28 13:42 UTC
-"t12_network_training" time elapsed: 00:00:03
+"t12_network_training" end time: Nov 28 14:41 UTC
+"t12_network_training" time elapsed: 00:00:02
 ----------------------------------------------------------
 
 14/15 Testing: t13_bce_cost
 14/15 Test: t13_bce_cost
 Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t13_bce_cost" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t13_bce_cost" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
 Directory: /workspaces/practice_1/build-tests/tests
-"t13_bce_cost" start time: Nov 28 13:42 UTC
+"t13_bce_cost" start time: Nov 28 14:41 UTC
 Output:
 ----------------------------------------------------------
 [ 15%] Built target gtest
@@ -398,10 +398,10 @@ Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/goog
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.71 sec
+Test time =   0.68 sec
 ----------------------------------------------------------
 Test Passed.
-"t13_bce_cost" end time: Nov 28 13:42 UTC
+"t13_bce_cost" end time: Nov 28 14:41 UTC
 "t13_bce_cost" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -409,7 +409,7 @@ Test Passed.
 15/15 Test: t14_bce_accuracy_gradient
 Command: "/usr/local/bin/cmake" "-DBUILD_DIR=/workspaces/practice_1/build-tests" "-DTARGET=t14_bce_accuracy_gradient" "-DCONFIG=" "-DEXECUTABLE=/workspaces/practice_1/build-tests/tests/t14_bce_accuracy_gradient" "-P" "/workspaces/practice_1/tests/cmake/BuildAndRun.cmake"
 Directory: /workspaces/practice_1/build-tests/tests
-"t14_bce_accuracy_gradient" start time: Nov 28 13:42 UTC
+"t14_bce_accuracy_gradient" start time: Nov 28 14:41 UTC
 Output:
 ----------------------------------------------------------
 [ 15%] Built target gtest
@@ -430,14 +430,14 @@ Running main() from /workspaces/practice_1/build-tests/_deps/googletest-src/goog
 [==========] 2 tests from 1 test suite ran. (0 ms total)
 [  PASSED  ] 2 tests.
 <end of output>
-Test time =   0.72 sec
+Test time =   0.70 sec
 ----------------------------------------------------------
 Test Passed.
-"t14_bce_accuracy_gradient" end time: Nov 28 13:42 UTC
+"t14_bce_accuracy_gradient" end time: Nov 28 14:41 UTC
 "t14_bce_accuracy_gradient" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Nov 28 13:42 UTC
+End testing: Nov 28 14:41 UTC
 
-unit =  15.00 sec*proc
+unit =  12.25 sec*proc
 
