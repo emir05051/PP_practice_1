@@ -1,0 +1,5 @@
+This is job 57605048
+Training on 10000 samples in batches of up to 32...
+Epoch 1: cost=0.419799, accuracy=0.86248
+Epoch 10: cost=0.161406, accuracy=0.94377
+Full-dataset accuracy after training: 0.94868
