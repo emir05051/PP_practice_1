@@ -1,0 +1,9 @@
+IDE (Visual Studio Code) and Extensions Used:
+
+Dev Containers and Container Tools:
+Connecting to local Docker container to replicate Lichtenberg Cluster environment locally.
+Used for creating development environment.
+
+C/C++ and C/C++ DevTools:
+Standard C++ development support like syntax highlighting and code-completion. 
+Limited to static code completion like method signatures, variable names without any ai generation.
