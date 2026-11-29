@@ -2,25 +2,25 @@
 
 /*
 Fill in the names of the group members that implemented the individual tasks.
-Multiple authors as well as the full group can be named per task. 
+Multiple authors as well as the full group can be named per task.
 Example: #define AUTHORS_3_A "Tim Heldmann, Lukas Rothenberger"
 */
 
-#define AUTHORS_3_A ""
-#define AUTHORS_3_B ""
+#define AUTHORS_3_A "Emir Abdrazakov, Ayana Abdrazakova, Sercan Cok"
+#define AUTHORS_3_B "Emir Abdrazakov, Ayana Abdrazakova, Sercan Cok"
 
-#define AUTHORS_4_A ""
-#define AUTHORS_4_B ""
+#define AUTHORS_4_A "Emir Abdrazakov, Ayana Abdrazakova, Sercan Cok"
+#define AUTHORS_4_B "Emir Abdrazakov, Ayana Abdrazakova, Sercan Cok"
 
-#define AUTHORS_5_A ""
-#define AUTHORS_5_B ""
-#define AUTHORS_5_C ""
-#define AUTHORS_5_D ""
+#define AUTHORS_5_A "Emir Abdrazakov, Ayana Abdrazakova, Sercan Cok"
+#define AUTHORS_5_B "Emir Abdrazakov, Ayana Abdrazakova, Sercan Cok"
+#define AUTHORS_5_C "Emir Abdrazakov, Ayana Abdrazakova, Sercan Cok"
+#define AUTHORS_5_D "Emir Abdrazakov, Ayana Abdrazakova, Sercan Cok"
 
-#define AUTHORS_6_A ""
-#define AUTHORS_6_B ""
-#define AUTHORS_6_C ""
-#define AUTHORS_6_D ""
+#define AUTHORS_6_A "Emir Abdrazakov, Ayana Abdrazakova, Sercan Cok"
+#define AUTHORS_6_B "Emir Abdrazakov, Ayana Abdrazakova, Sercan Cok"
+#define AUTHORS_6_C "Emir Abdrazakov, Ayana Abdrazakova, Sercan Cok"
+#define AUTHORS_6_D "Emir Abdrazakov, Ayana Abdrazakova, Sercan Cok"
 
-#define AUTHORS_7_A ""
-#define AUTHORS_7_B ""
+#define AUTHORS_7_A "Emir Abdrazakov, Ayana Abdrazakova, Sercan Cok"
+#define AUTHORS_7_B "Emir Abdrazakov, Ayana Abdrazakova, Sercan Cok"
